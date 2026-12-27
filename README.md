@@ -1,7 +1,25 @@
-# 🌿 ArnabX Git Graph
+<div align="center">
 
-![Release](https://img.shields.io/badge/release-v1.0.0-38bdf8?style=flat-square) ![License](https://img.shields.io/badge/license-MIT-10b981?style=flat-square) ![CI](https://img.shields.io/badge/CI-passing-22c55e?style=flat-square)
+# ⚡ Arnabx Git Graph
+### Visual Git commit, branching & merge-tree simulator.
 
-Visual Git commit, branching & merge-tree simulator.
+<p>
+  <a href="https://arnabdas789.github.io/arnabx-git-graph/"><img src="https://img.shields.io/badge/Live_Demo-Launch-00C853?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+  <a href="https://arnabdas789.github.io/arnabdas789/"><img src="https://img.shields.io/badge/ArnabX_App_Store-Explore-8B5CF6?style=for-the-badge" /></a>
+  <img src="https://img.shields.io/badge/Tech-HTML-0ea5e9?style=for-the-badge" />
+</p>
 
-🔗 **Live App:** https://arnabdas789.github.io/arnabx-git-graph/
+</div>
+
+---
+
+### 🚀 Quick Links
+- **Live Web App:** [https://arnabdas789.github.io/arnabx-git-graph/](https://arnabdas789.github.io/arnabx-git-graph/)
+- **Source Code:** [https://github.com/arnabdas789/arnabx-git-graph](https://github.com/arnabdas789/arnabx-git-graph)
+- **Ecosystem Hub:** [31-Pillar ArnabX Ecosystem](https://github.com/arnabdas789)
+
+---
+
+<div align="center">
+  Built with ⚡ by <a href="https://github.com/arnabdas789">Arnab Das</a>
+</div>
