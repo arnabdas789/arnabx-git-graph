@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>🌿 ArnabX Git Graph</title><link rel="manifest" href="manifest.json"><meta name="description" content="Visual Git commit, branching & merge-tree simulator.">
+<style>*{box-sizing:border-box;margin:0;padding:0;font-family:system-ui,sans-serif}body{background:#050811;color:#f8fafc;padding:1.5rem;max-width:900px;margin:auto}.card{background:#0f172a;border:1px solid #1e293b;border-radius:12px;padding:1.4rem;margin-top:1.2rem}input,button{width:100%;padding:0.7rem;margin-top:0.6rem;border-radius:8px;border:1px solid #334155;background:#050811;color:#fff}button{background:#0284c7;border:none;font-weight:700;cursor:pointer}pre{background:#050811;padding:0.8rem;border-radius:8px;border:1px solid #1e293b;overflow-x:auto}</style>
+</head><body><h1>🌿 ArnabX Git Graph</h1><p style="color:#94a3b8;font-size:0.9rem">Visual Git commit, branching & merge-tree simulator.</p><div class="card"><h2>🌿 Interactive Git Commit & Branch Tree</h2>
+     <input id="msg" value="feat: add auth middleware" placeholder="Commit message...">
+     <button onclick="addCommit()">Commit to Main</button>
+     <button onclick="branchOut()" style="background:#059669">Create & Merge Feature Branch</button>
+     <pre id="tree" style="margin-top:1rem;color:#34d399"></pre>
+     <script>
+       let log=["* a1b2c3d (HEAD -> main) initial commit"];
+       function render(){tree.textContent=log.join('\n');}
+       function addCommit(){const h=Math.random().toString(16).slice(2,9);log.unshift(`* ${h} (main) ${msg.value||'update'}`);render();}
+       function branchOut(){const h1=Math.random().toString(16).slice(2,9),h2=Math.random().toString(16).slice(2,9);log.unshift(`*   ${h2} (HEAD -> main) Merge branch 'feat'\n|\  \n| * ${h1} (feat) implement feature\n|/`);render();}
+       render();
+     </script></div>
+<footer style="margin-top:2rem;padding-top:1rem;border-top:1px solid #1e293b;text-align:center;font-size:0.82rem;color:#94a3b8">🌐 Part of the <a href="https://arnabdas789.github.io/arnabx-ecosystem-hub/" style="color:#38bdf8">20-Pillar ArnabX Ecosystem</a></footer>
+<script src="palette.js"></script></body></html>
