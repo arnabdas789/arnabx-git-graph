@@ -1,1 +1,8 @@
-{"name": "\ud83c\udf3f ArnabX Git Graph", "short_name": "\ud83c\udf3f ArnabX Git Graph", "start_url": "./", "display": "standalone"}
+{
+  "name": "Git Graph",
+  "short_name": "Git Graph",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#38bdf8"
+}
